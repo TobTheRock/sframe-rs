@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 ## [2.1.1] - 2026-12-13
 
+### Build
+
+- Raise the minimum supported Rust version (MSRV) from 1.85 to 1.89, so dependency resolution picks up the ctutils fix for RUSTSEC-2026-0385
+
+### Dependencies
+
+- Update bitfield from 0.19 to 0.21
+
 
 ## [2.1.0] - 2026-10-15
 
