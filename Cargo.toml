@@ -2,7 +2,7 @@
 edition = "2024"
 license = "MIT/Apache-2.0"
 name = "sframe"
-rust-version = "1.85"
+rust-version = "1.89"
 version = "2.1.0"
 
 authors = [
